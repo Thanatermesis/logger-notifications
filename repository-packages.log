@@ -80303,3 +80303,18 @@ elive-tools_3.8.52+202612111922.git44ce7292-13trixie46_all.deb
 
 -------- Sat Dec 12 09:57:05 AM +07 2026 --------
 elive-tools_3.8.52+202612120243.git692f1a9a-13trixie46_all.deb
+
+
+
+-------- Sat Dec 12 03:46:11 PM +07 2026 --------
+elive-etc_3.8.52+202612120616.gitb7ddfcf5-13trixie6_all.deb
+virtualbox_7.2.22-dfsg-2_amd64.deb
+virtualbox-dbgsym_7.2.22-dfsg-2_amd64.deb
+virtualbox-dkms_7.2.22-dfsg-2_amd64.deb
+virtualbox-guest-utils_7.2.22-dfsg-2_amd64.deb
+virtualbox-guest-utils-dbgsym_7.2.22-dfsg-2_amd64.deb
+virtualbox-guest-x11_7.2.22-dfsg-2_amd64.deb
+virtualbox-guest-x11-dbgsym_7.2.22-dfsg-2_amd64.deb
+virtualbox-qt_7.2.22-dfsg-2_amd64.deb
+virtualbox-qt-dbgsym_7.2.22-dfsg-2_amd64.deb
+virtualbox-source_7.2.22-dfsg-2_amd64.deb
